@@ -153,6 +153,7 @@ test('folder with a space: the structure test passes', () => {
       process.execPath,
       [
         '--test',
+        '--test-reporter=tap',
         '--test-name-pattern=the companion app passes its own rules',
         'test/tools.test.mjs',
       ],
